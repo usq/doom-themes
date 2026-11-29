@@ -147,6 +147,13 @@ Can be an integer to determine the exact padding."
    ;;;; magit
    (magit-branch-current :foreground blue :box t)
    (magit-branch-remote-head :foreground green)
+   ;;;;; ediff
+   (ediff-current-diff-A :background (doom-blend red bg 0.15) :extend t)
+   (ediff-fine-diff-A :background (doom-blend red bg 0.2) :extend t)
+   (ediff-current-diff-B :background (doom-blend green bg 0.15) :extend t)
+   (ediff-fine-diff-B :background (doom-blend green bg 0.2) :extend t)
+   (ediff-current-diff-C :background (doom-blend green bg 0.15) :extend t)
+   (ediff-fine-diff-C :background (doom-blend green bg 0.2) :extend t)
    ))
 
 ;;; doom-palenight-theme.el ends here
