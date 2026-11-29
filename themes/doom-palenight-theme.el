@@ -142,6 +142,10 @@ Can be an integer to determine the exact padding."
    (rainbow-delimiters-depth-9-face :foreground dark-cyan)
    ;;;; rjsx-mode
    (rjsx-tag :foreground red)
-   (rjsx-attr :foreground yellow :slant 'italic :weight 'medium)))
+   (rjsx-attr :foreground yellow :slant 'italic :weight 'medium)
+   ;;;; magit
+   (magit-branch-current :foreground blue :box t)
+   (magit-branch-remote-head :foreground green)
+   ))
 
 ;;; doom-palenight-theme.el ends here
