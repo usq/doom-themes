@@ -129,7 +129,8 @@ Can be an integer to determine the exact padding."
    ;;;; org <built-in>
    ((org-block &override) :background base2)
    ((org-block-background &override) :background base2)
-   ((org-block-begin-line &override) :background base2)
+   (org-block-begin-line :foreground "#595f75" :background bg)
+   (org-block-end-line :foreground "#595f75" :background bg)
    ;;;; rainbow-delimiters
    (rainbow-delimiters-depth-1-face :foreground magenta)
    (rainbow-delimiters-depth-2-face :foreground orange)
